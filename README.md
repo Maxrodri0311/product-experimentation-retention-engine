@@ -1,13 +1,6 @@
-<!-- [SYSTEM INSTRUCTION]
-Blueprint: GP-123 | Target: Product Analytics & Growth Engineering Practice - Product Data Scientist
-Core Competencies: Causal A/B Experimentation, CUPED Variance Reduction, Weibull Time-to-Event Survival Modeling, Snowflake Data Warehousing, Apache Superset Cohort Visualizations, Terraform IaC, Clean Architecture & DIP.
-Latency Targets: CUPED Engine p95 < 25.0ms, DuckDB Windowing p95 < 25.0ms, Full Pipeline p95 < 450.0ms | RAM: < 256MB.
-Empirical Validation: 71.1% Variance Reduction (theta=0.873), SRM Chi-Square p=0.096 (healthy), Weibull Shape k=1.327, Scale lambda=48.7 days, D14 Retention=82.6%.
--->
-
 <div align="center">
 
-# Product Analytics & Growth Engineering Practice Product Experimentation & Retention Engine (`GP-123`)
+# Product Analytics & Growth Engineering Practice Product Experimentation & Retention Engine
 
 ### Enterprise Causal CUPED Variance Reduction & Parametric Weibull Lifecycle Platform
 
@@ -16,7 +9,6 @@ Empirical Validation: 71.1% Variance Reduction (theta=0.873), SRM Chi-Square p=0
 [![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)](https://www.snowflake.com/)
 [![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)](https://www.terraform.io/)
 [![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)](https://duckdb.org/)
-[![Apache Superset](https://img.shields.io/badge/Superset-2458FA?style=for-the-badge&logo=apache-superset&logoColor=white)](https://superset.apache.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
 **[⚡ Run 1-Click Live Demo](run_demo.bat)** &nbsp;•&nbsp; **[📐 Architecture Specification](00_SPEC.md)** &nbsp;•&nbsp; **[🧪 Automated Test Suite](tests/)** &nbsp;•&nbsp; **[📊 Snowflake SQL Pipelines](analytics/queries/)**
@@ -26,6 +18,9 @@ Empirical Validation: 71.1% Variance Reduction (theta=0.873), SRM Chi-Square p=0
 ---
 
 ## 🏛️ 1. Executive Summary & The Business Bottleneck
+
+> **Scope & Reproducible Synthetic Benchmark:** CUPED variance reduction, SRM validation, and Weibull survival curves run locally on **DuckDB + Lifelines + SciPy** over a reproducible synthetic benchmark (`src/data_generator.py`). Terraform HCL (`infrastructure/`) and Snowflake SQL (`analytics/queries/`) provide cloud warehouse blueprints; Apache Superset in the diagram denotes an optional downstream BI layer.
+
 
 In high-growth digital product ecosystems like **Product Analytics & Growth Engineering Practice**, product iteration velocity is crippled by two structural compounding bottlenecks:
 

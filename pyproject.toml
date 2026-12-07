@@ -5,9 +5,9 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "kake-product-data-scientist-bridge-project"
 version = "0.1.0"
-description = "GP-123 - Kake Product Experimentation & Retention Engine: CUPED Causal Variance Reduction and Weibull Survival Analysis for Onboarding Drop-off Mitigation"
+description = "Kake Product Experimentation & Retention Engine: CUPED Causal Variance Reduction and Weibull Survival Analysis for Onboarding Drop-off Mitigation"
 authors = [
-    { name = "Maximiliano Rodriguez", email = "candidate@example.com" }
+    { name = "Maximiliano Rodriguez" }
 ]
 readme = "README.md"
 requires-python = ">=3.10"
